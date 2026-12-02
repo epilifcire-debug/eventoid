@@ -31,7 +31,7 @@ export interface HourPoint { h: string; in: number; out: number }
 
 const DEMO_SETTINGS: AppSettings = {
   offline_hours: 24, offline_warn_hours: 6, full_sync_hours_before: 1, queue_alert_threshold: 50,
-  reread_interval_s: 20, result_time_s: 5, denied_streak_alert: 5, signature_path: null, signature_visible: true, signature_link: 'https://efcsys.com.br',
+  reread_interval_s: 20, result_time_s: 5, denied_streak_alert: 5, signature_path: null, signature_visible: true, signature_link: 'https://www.efcsys.com',
 };
 export interface ConsentTerm { id: string; version: string; purpose: string; retention: string; body: string }
 const DEMO_TERM: ConsentTerm = {

@@ -16,7 +16,7 @@ export const DEMO_MODE = env.VITE_DEMO_MODE === 'true';
 /** 'memory' = preview publicado (sem depender da URL); padrão = BrowserRouter. */
 export const ROUTER_MODE = (env.VITE_ROUTER as 'memory' | 'hash' | undefined) ?? 'browser';
 
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.0.1';
 
 export const READER_RESULT_SECONDS = 5;
 export const READER_REREAD_BLOCK_SECONDS = 20;

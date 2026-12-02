@@ -372,7 +372,7 @@ create table public.app_settings (
   denied_streak_alert int not null default 5,
   signature_path text,
   signature_visible boolean not null default true,
-  signature_link text default 'https://efcsys.com.br',
+  signature_link text default 'https://www.efcsys.com',
   updated_by uuid references public.profiles (id),
   updated_at timestamptz not null default now()
 );
